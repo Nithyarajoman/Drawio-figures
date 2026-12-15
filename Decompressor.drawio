@@ -2544,28 +2544,31 @@
           <mxGeometry height="289" width="450" x="1256" y="6533" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-77" parent="mygEeMXhD5ktdmblwrWl-76" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=27;fontFamily=Arial;fontColor=#192841;fontStyle=1;spacing=0;connectable=0;" value="16 combinational bin stages" vertex="1">
-          <mxGeometry height="40" width="416" x="17" y="37" as="geometry" />
+          <mxGeometry height="40" width="416" x="17" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="mygEeMXhD5ktdmblwrWl-145" edge="1" parent="mygEeMXhD5ktdmblwrWl-76" source="mygEeMXhD5ktdmblwrWl-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="mygEeMXhD5ktdmblwrWl-81" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-79" parent="mygEeMXhD5ktdmblwrWl-76" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#91B4D3;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="55" width="99" x="22" y="107" as="geometry" />
+          <mxGeometry height="55" width="99" x="22" y="133" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-80" parent="mygEeMXhD5ktdmblwrWl-79" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontColor=#192841;fontStyle=1;spacing=0;connectable=0;" value="Stage 1" vertex="1">
           <mxGeometry height="37" width="91" x="4" y="9" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-81" parent="mygEeMXhD5ktdmblwrWl-76" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#91B4D3;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="55" width="99" x="140" y="107" as="geometry" />
+          <mxGeometry height="55" width="99" x="140" y="133" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-82" parent="mygEeMXhD5ktdmblwrWl-81" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontColor=#192841;fontStyle=1;spacing=0;connectable=0;" value="Stage 2" vertex="1">
           <mxGeometry height="37" width="91" x="4" y="9" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-83" parent="mygEeMXhD5ktdmblwrWl-76" style="rounded=1;arcSize=9;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#91B4D3;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="55" width="99" x="329" y="107" as="geometry" />
+          <mxGeometry height="55" width="99" x="329" y="133" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-84" parent="mygEeMXhD5ktdmblwrWl-83" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=18;fontFamily=Arial;fontColor=#192841;fontStyle=1;spacing=0;connectable=0;" value="Stage 16" vertex="1">
           <mxGeometry height="37" width="91" x="4" y="9" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-85" parent="mygEeMXhD5ktdmblwrWl-76" style="rounded=1;arcSize=13;whiteSpace=wrap;html=1;fillColor=#E8F2FC;strokeColor=#E8F2FC;strokeWidth=1.5;" value="" vertex="1">
-          <mxGeometry height="39" width="42" x="263" y="115" as="geometry" />
+          <mxGeometry height="39" width="42" x="263" y="141" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-86" parent="mygEeMXhD5ktdmblwrWl-85" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=25;fontFamily=Arial;fontColor=#1C5483;fontStyle=0;spacing=0;connectable=0;" value="…" vertex="1">
           <mxGeometry height="35" width="40" x="1" as="geometry" />
