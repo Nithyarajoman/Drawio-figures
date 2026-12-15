@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36">
   <diagram name="Decompressor architecture" id="7FQAbGWQgKwpJDsRCqZl">
-    <mxGraphModel dx="1414" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1704" dy="936" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2595,10 +2595,7 @@
           <mxGeometry height="135" width="470" x="1236" y="6939" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-101" parent="mygEeMXhD5ktdmblwrWl-100" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=22;fontFamily=Arial;fontColor=#192841;fontStyle=1;spacing=0;connectable=0;" value="Arithmetic and context registers" vertex="1">
-          <mxGeometry height="34" width="444" x="13" y="13" as="geometry" />
-        </mxCell>
-        <mxCell id="mygEeMXhD5ktdmblwrWl-102" parent="mygEeMXhD5ktdmblwrWl-100" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontFamily=Arial;fontColor=#455772;fontStyle=0;spacing=0;connectable=0;" value="Save the interval, code, and counts on a symbol commit.&lt;br&gt;Start the next weight with a fresh Debinarizer state." vertex="1">
-          <mxGeometry height="49" width="444" x="13" y="55" as="geometry" />
+          <mxGeometry height="34" width="444" x="14" y="41.78" as="geometry" />
         </mxCell>
         <mxCell id="mygEeMXhD5ktdmblwrWl-103" edge="1" parent="1" style="edgeStyle=segmentEdgeStyle;rounded=0;strokeColor=#1C5483;strokeWidth=2;endArrow=block;endFill=1;endSize=7;exitX=1.00000000;exitY=0.21081081;entryX=0.00000000;entryY=0.21081081;" target="mygEeMXhD5ktdmblwrWl-70">
           <mxGeometry relative="1" as="geometry">
